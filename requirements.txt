@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn
+gunicorn
+sqlalchemy
+asyncpg
+passlib[bcrypt]
+python-jose
+pydantic
+email-validator
+requests
